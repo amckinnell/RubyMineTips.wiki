@@ -1,3 +1,9 @@
+---
+
+Sadly, it appears that the Palua App has been removed from the App Store.
+
+---
+
 **Rationale**
 
 RubyMine uses function keys to map commands.
