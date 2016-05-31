@@ -14,7 +14,6 @@ A place to collect RubyMine Tips and Tricks.
 1. [[Link Developer Tools to RubyMine]]
 1. [[Use RubyMine to Diff Files or Directories | File Diff]]
 1. [[Highlight Code for a Keynote Presentation | Highlight Code for Keynote]]
-1. [[Palua App for Function Keys | Palua App]]
 1. [[Learn Keyboard Shortcuts with Key Promoter | Key Promoter]]
 1. [[Run Every Test in a Spec File | Run Every Test]]
 1. [[Automatically Start Zeus on RubyMine Startup | Startup Tasks ]]
@@ -31,3 +30,7 @@ Possibilities
 1. Paste from History
 1. Code Coverage
 1. Simplify the Menu Structure
+
+Obsolete
+
+1. [[Palua App for Function Keys | Palua App]]
