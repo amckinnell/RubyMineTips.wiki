@@ -23,4 +23,12 @@ If you are successful you should see links when you show the commit history for 
 
 ![Jump from Git History](https://github.com/amckinnell/RubyMineTips/blob/master/images/jump-to-issue-tracker-from-git-history.png)
 
+More settings that do the trick where I work are:
+
+Setting    | Value
+:------    | :----
+Issue ID   | ^#?([0-9a-zA-Z]*)\b -.*
+Issue link | https://trello.com/c/$1/ 
+
+
 
