@@ -27,7 +27,7 @@ More settings that do the trick where I work are:
 
 Setting    | Value
 :------    | :----
-Issue ID   | ^#?([0-9a-zA-Z]*)\b -.*
+Issue ID   | ^#?([0-9a-zA-Z]*)\b -.+
 Issue link | https://trello.com/c/$1/ 
 
 
