@@ -9,7 +9,7 @@ select _RSpec Test Template_ on the _Templates_ tab.
 
 We use the following test template:
 
-````
+````ruby
 #parse("Ruby File Header.rb")
 require "unit_spec_helper"
 
