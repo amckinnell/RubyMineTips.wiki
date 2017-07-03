@@ -2,13 +2,13 @@ Tweak your developer tools so that links open in RubyMine. In our example we sho
 
 ### Rails Footnotes
 
-````
+````ruby
 f.prefix = "x-mine://open?file=%s&line=%d"
 ````
 
 ### Better Errors
 
-````
+````ruby
 BetterErrors.editor = "x-mine://open?file=%{file}&line=%{line}" if defined? BetterErrors
 ````
 
