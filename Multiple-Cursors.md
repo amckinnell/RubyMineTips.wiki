@@ -10,12 +10,12 @@ command+ctrl+g | acts like ctrl+g for all matching text in the current file
 
 Tip: select extra punctuation characters (like a dot or parentheses) to avoid partial matches.
 
-###Alternative Techniques
+### Alternative Techniques
 
 Place multiple cursors one at a time using `alt+left mouse click`.
 
 Create a vertical column of multiple cursors using `alt` followed by `alt+down arrow`.
 
-###Bonus Points
+### Bonus Points
 
 Experiment with cutting and pasting combined with multiple cursors.
