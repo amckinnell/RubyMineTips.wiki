@@ -6,4 +6,4 @@ Wouldn't it be great if `F3` set a bookmark when RubyMine was active but trigger
 
 **Mechanism**
 
-Turns out there is an application that does exactly what we need: [Fluor](https://github.com/Pyroh/Fluor).
+Turns out there is an OS X application that does exactly what we need: [Fluor](https://github.com/Pyroh/Fluor).
