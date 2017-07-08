@@ -30,7 +30,3 @@ Possibilities
 
 1. Code Coverage
 1. Simplify the Menu Structure
-
-Obsolete
-
-1. [[Palua App for Function Keys | Palua App]]
