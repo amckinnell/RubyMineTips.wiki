@@ -27,3 +27,4 @@ Notes:
 
 1. Some of these are the default bindings (as denoted by _Yes_ in the _Default_ column);
 1. I remove the existing bindings (this may not work for you).
+1. My starting keybinding in Eclipse (Mac OS X)
