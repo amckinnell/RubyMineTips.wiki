@@ -5,6 +5,7 @@ A place to collect RubyMine Tips and Tricks.
 1. [[Multiple Cursors | Multiple Cursors]]
 1. [[Adjust Keymap for Refactoring | Refactoring Keymap]]
 1. [[Paste from History | Paste from History]]
+1. [[Efficient Access to the Function Keys | Function-Key-Efficiency ]]
 1. [[Simplify Project View by Excluding Directories | Exclude Directories]]
 1. [[Simplify Project View with a Scope | Scopes]]
 1. [[Add a Smart Debugging Print for Rails | Rails Debugging Print]]
