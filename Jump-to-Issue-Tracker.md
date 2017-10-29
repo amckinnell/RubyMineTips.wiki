@@ -14,8 +14,8 @@ The settings that do the trick where I work are:
 
 Setting    | Value
 :------    | :----
-Issue ID   | ^(\w+)-(\d+)
-Issue link | https://jira_host/browse/$1-$2 
+Issue ID   | [A-Z]+\-\d
+Issue link | https://jira-host/browse/$0 
 
 If you are successful you should see links when you show the commit history for a file.
 
