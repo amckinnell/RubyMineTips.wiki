@@ -17,7 +17,7 @@ Setting    | Value
 Issue ID   | [A-Z]+\-\d
 Issue link | https://jira-host/browse/$0 
 
-Rubymine has support for connecting to Jira. Click the button to the right of the plus sign. The tooltip is `Add Jira Pattern`.
+**Note**: Rubymine has support for connecting to Jira. Click the button to the right of the plus sign. The tooltip is `Add Jira Pattern`.
 
 If you are successful you should see links when you show the commit history for a file.
 
