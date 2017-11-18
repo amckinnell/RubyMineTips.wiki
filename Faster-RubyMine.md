@@ -11,7 +11,7 @@ There are a number of improvements that can make a big difference to the out of 
 
 **Increase Memory**
 
-Navigate to: _Help > Edit Custom VM Options..._ and be sure you've given yourself enough memory:
+Navigate to: _Help > Edit Custom VM Options..._ and be sure you've given yourself enough memory by bumping up the default values for `-Xms` and `-Xmx`:
 
     -Xms2g
     -Xmx2g
