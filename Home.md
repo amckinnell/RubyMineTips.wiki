@@ -31,3 +31,4 @@ Possibilities
 
 1. Code Coverage
 1. Simplify the Menu Structure
+1. Table Editor for CSV Files
