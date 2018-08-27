@@ -15,7 +15,7 @@ The settings that do the trick where I work are:
 Setting    | Value
 :------    | :----
 Issue ID   | [A-Z]+\-\d
-Issue link | https://<jira-url>/browse/$0 
+Issue link | https://jira-url/browse/$0 
 
 **Note**: Rubymine has built in support for connecting to Jira. Click the button to the right of the plus sign. The tooltip is `Add Jira Pattern`.
 
