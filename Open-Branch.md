@@ -12,10 +12,14 @@ mine_branch () {
   then
     branch=master
   else
-	branch=$1
+    branch=$1
   fi
   git diff --name-only --diff-filter=d $branch | xargs -r mine .
 }
 ```
 
-Note: you will need to `brew install findutils` and follow instructions to get the `-r` option for `xargs`.
+Notes:
+
+1. You will need to `brew install findutils` and follow instructions to get the `-r` option for `xargs`.
+2. Change `master` to whatever you use. For example, you have switched to `main`.
+3. This script assumes that you have installed the `mine` using `RubyMine > Tools > Create Command-line Launcher...`.
