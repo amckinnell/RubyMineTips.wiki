@@ -10,7 +10,7 @@ Add this command line script to your shell:
 mine_branch () {
   if [[ "$1" == "" ]]
   then
-    branch=master
+    branch=main
   else
     branch=$1
   fi
@@ -21,5 +21,5 @@ mine_branch () {
 Notes:
 
 1. You will need to `brew install findutils` and follow instructions to get the `-r` option for `xargs`.
-2. Change `master` to whatever you use. For example, you might have switched to `main`.
+2. Change `main` to whatever you use. For example, you might have your main branch named `master`.
 3. This script assumes that you have installed the `mine` using `RubyMine > Tools > Create Command-line Launcher...`.
