@@ -21,5 +21,5 @@ mine_branch () {
 Notes:
 
 1. You will need to `brew install findutils` and follow instructions to get the `-r` option for `xargs`.
-2. Change `master` to whatever you use. For example, you have switched to `main`.
+2. Change `master` to whatever you use. For example, you might have switched to `main`.
 3. This script assumes that you have installed the `mine` using `RubyMine > Tools > Create Command-line Launcher...`.
