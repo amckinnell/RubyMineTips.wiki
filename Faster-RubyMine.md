@@ -11,12 +11,14 @@ There are a number of improvements that can make a big difference to the out of 
 
 **Increase Memory**
 
-Navigate to: _Help > Edit Custom VM Options..._ and be sure you've given yourself enough memory by bumping up the default values for `-Xms` and `-Xmx`:
+Navigate to: _Help > Change Memory Settings_ and give yourself enough memory. I like to monitor memory by enabling the _Memory Indicator_ in the bottom toolbar.
 
-    -Xms2g
-    -Xmx2g
+Alternatively navigate to: _Help > Edit Custom VM Options..._ and give yourself enough memory by bumping up the default values for `-Xms` and `-Xmx`:
 
-Essentially you want to give RubyMine a JVM with `2g` (or more) of memory.
+    -Xms3g
+    -Xmx3g
+
+Essentially you want to give RubyMine a JVM with `3g` (or more) of memory.
 If you have an especially large project and you want to run code inspections for the whole project,
 you may have to increase the maximum memory allocation by using `-Xmx4g`.
 
