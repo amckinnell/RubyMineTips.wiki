@@ -18,7 +18,6 @@ A place to collect RubyMine Tips and Tricks.
 1. [[Highlight Code for a Keynote Presentation | Highlight Code for Keynote]]
 1. [[Learn Keyboard Shortcuts with Key Promoter | Key Promoter]]
 1. [[Run Every Test in a Spec File | Run Every Test]]
-1. [[Automatically Start Zeus on RubyMine Startup | Startup Tasks]]
 1. [[Database Plugin Tips | Database Plugin]]
 1. [[Open All Files in Branch | Open Branch]]
 
@@ -33,3 +32,7 @@ Possibilities
 1. Code Coverage
 1. Simplify the Menu Structure
 1. Table Editor for CSV Files
+
+Archived
+
+1. [[Automatically Start Zeus on RubyMine Startup | Startup Tasks]]
