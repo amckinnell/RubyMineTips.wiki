@@ -10,7 +10,6 @@ A place to collect RubyMine Tips and Tricks.
 1. [[Simplify Project View with a Scope | Scopes]]
 1. [[Add a Smart Debugging Print for Rails | Rails Debugging Print]]
 1. [[Jump from a Commit into Your Issue Tracker | Jump to Issue Tracker]]
-1. [[Launch Rails Server with a Foreman Configuration | Foreman Rails Server]]
 1. [[Personal TODO Comments While Coding | Personal TODO Comment]]
 1. [[RSpec Test Template | RSpec Test Template]]
 1. [[Link Developer Tools to RubyMine]]
@@ -20,6 +19,7 @@ A place to collect RubyMine Tips and Tricks.
 1. [[Run Every Test in a Spec File | Run Every Test]]
 1. [[Database Plugin Tips | Database Plugin]]
 1. [[Open All Files in Branch | Open Branch]]
+1. [[Launch Rails Server with an Overmind Configuration | Overmind Rails Server]]
 
 Work in Progress
 
@@ -36,3 +36,4 @@ Possibilities
 Archived
 
 1. [[Automatically Start Zeus on RubyMine Startup | Startup Tasks]]
+1. [[Launch Rails Server with a Foreman Configuration | Foreman Rails Server]]
