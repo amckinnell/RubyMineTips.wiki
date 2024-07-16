@@ -1,6 +1,6 @@
 **Rationale**
 
-If you use an Overmind configuration to launch Rails server you can configure RubyMine to do the same. 
+If you use an [Overmind](https://github.com/DarthSim/overmind] configuration) to launch Rails server you can configure RubyMine to do the same. 
 
 **Mechanism**
 
